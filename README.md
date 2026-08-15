@@ -1,3 +1,5 @@
+
+
 ![QQ截图.jpg](https://i.loli.net/2020/03/05/gXJ193jSiLBTKZo.jpg)
 
 ## A-Lin
@@ -31,6 +33,7 @@
 
  - `show_theme` : 填1为大图展示，填2为右图展示，填3为微语展示
  - `top_img` : 此处填写展示图的url
+ 在Typecho后台编辑文章时，请在侧边栏“自定义字段”处添加上述字段即可生效。
 
 ## 自定义页面
 
